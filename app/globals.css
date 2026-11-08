@@ -151,6 +151,9 @@
   html {
     scroll-behavior: smooth;
   }
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
   a:focus-visible,
   button:focus-visible,
   input:focus-visible {
