@@ -144,9 +144,9 @@ export const nodes: GraphNode[] = [
   },
   {
     id: "langgraph",
-    label: "LangGraph Agentic Platform",
+    label: "LangGraph Form Agent",
     kind: "project",
-    detail: "Multi-agent system: real-time news analytics, geospatial risk scoring, automated alerting",
+    detail: "An agent that registers a business through a web form on its own, built in a one-day sprint",
     meta: "Personal project",
     section: "work",
   },
@@ -162,7 +162,7 @@ export const nodes: GraphNode[] = [
     id: "archival-system",
     label: "Archival Inventory System",
     kind: "project",
-    detail: "Indexed and reported across a 2.5M+ item physical and digital repository",
+    detail: "Inventory and reporting system indexing 9,500+ records",
     meta: "ASU Library Systems",
     section: "foundations",
   },
@@ -177,9 +177,9 @@ export const nodes: GraphNode[] = [
   },
   {
     id: "o-search",
-    label: "~35% faster retrieval",
+    label: "~35% less search time",
     kind: "outcome",
-    detail: "Reduction in contextual search time after graph modelling",
+    detail: "Contextual search time after modelling relationships explicitly",
     section: "now",
   },
   {
@@ -188,13 +188,6 @@ export const nodes: GraphNode[] = [
     kind: "outcome",
     detail: "Ingestion, validation and indexing workflows in production",
     section: "now",
-  },
-  {
-    id: "o-monitoring",
-    label: "~60% less manual monitoring",
-    kind: "outcome",
-    detail: "Agent orchestration replacing hand-watched supply-chain signals",
-    section: "work",
   },
   {
     id: "o-repository",
@@ -273,7 +266,6 @@ export const links: GraphLink[] = [
   { source: "info-catalog", target: "o-assets", kind: "produced" },
   { source: "kg-systems", target: "o-search", kind: "produced" },
   { source: "info-catalog", target: "o-uptime", kind: "produced" },
-  { source: "langgraph", target: "o-monitoring", kind: "produced" },
   { source: "archival-system", target: "o-visibility", kind: "produced" },
   { source: "archival-system", target: "o-dedupe", kind: "produced" },
 
@@ -293,7 +285,6 @@ export const links: GraphLink[] = [
   { source: "kg-systems", target: "vector-db", kind: "built-with" },
 
   { source: "langgraph", target: "langgraph-lib", kind: "built-with" },
-  { source: "langgraph", target: "langchain", kind: "built-with" },
   { source: "langgraph", target: "agentic", kind: "built-with" },
   { source: "langgraph", target: "llms", kind: "built-with" },
   { source: "langgraph", target: "python", kind: "built-with" },
