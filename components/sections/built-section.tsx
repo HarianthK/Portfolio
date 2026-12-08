@@ -194,7 +194,7 @@ const PROJECTS: Project[] = [
 
 // The AI work gets the full treatment; the rest sit in a compact list with the
 // detail behind "More", so every claim stays on the page. See DOCS.md.
-const FEATURED = ["LangGraph Agentic Platform", "Retrace", "Upstream"]
+const FEATURED = ["LangGraph Form Agent", "Retrace", "Upstream"]
 
 // The first sentence, up to a stop followed by a capital, so ".gz" and ".org" do not end it.
 function lead(summary: string) {
